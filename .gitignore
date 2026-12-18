@@ -1,0 +1,14 @@
+# setup_env.py が作る環境
+.venv/
+.uv/
+
+# Python
+__pycache__/
+*.pyc
+
+# 変換に使うファイルと出力
+*.step
+*.stp
+*.STEP
+*.STP
+*.dxf

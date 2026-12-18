@@ -1,0 +1,7 @@
+﻿Pythonが見つかりませんでした。
+
+1. https://www.python.org/downloads/windows/ を開き、
+   Python 3.13 の「Windows installer (64-bit)」をダウンロードします。
+2. インストーラーの最初の画面で「Add python.exe to PATH」にチェックを入れて
+   インストールします。
+3. もう一度 step2dxf.bat をダブルクリックしてください。
