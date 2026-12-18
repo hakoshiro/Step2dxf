@@ -2,6 +2,5 @@
 *.py text eol=lf
 *.png binary
 
-# Windowsで直接開くファイルは、どの環境で取得しても改行をCRLFにする
+# Windowsのバッチファイルは、どの環境で取得しても改行をCRLFにする
 *.bat text eol=crlf
-NO_PYTHON.txt text eol=crlf
