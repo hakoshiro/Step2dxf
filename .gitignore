@@ -1,6 +1,12 @@
 # setup_env.py が作る環境
 .venv/
+.venv-old*/
 .uv/
+.python/
+.python-*/
+
+# 手動でダウンロードしたファイルを置く場所
+downloads/
 
 # Python
 __pycache__/

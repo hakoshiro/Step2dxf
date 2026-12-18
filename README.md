@@ -14,13 +14,14 @@ STEPファイル(3D)から2DのDXFファイルを作成するプログラムで�
 1. 「Code」→「Download ZIP」でダウンロードし、「すべて展開」します。
 2. `step2dxf.bat` をダブルクリックします。
 
-初回だけ、必要なライブラリ(約80MB)を自動で取得します。対応するPythonがPCになければ、このフォルダ専用に取得します。
+初回だけ、必要なライブラリ(約80MB)を自動で取得します。対応するPythonがPCになければ、それも取得します(今あるPythonは変更しません)。
+自動で取得できないときは、画面の案内に従って、手動でダウンロードしたファイルを `downloads` フォルダに置いてください。準備が終わったら `downloads` は削除できます。
 
-**Mac / Linux**(tkinter が必要)
+**インストール済みのPythonを使う場合**(Mac / Linux もこちら。tkinter が必要)
 
 ```
-python3 setup_env.py
-.venv/bin/python step2dxf_gui.py
+pip install cadquery-ocp-novtk ezdxf
+python step2dxf_gui.py
 ```
 
 ## 使い方
@@ -38,11 +39,13 @@ STEPファイルを開き、出し方を選んで「DXFに書き出す」を押�
 
 ### コマンドで使う
 
+インストール済みのPythonに、上の `pip install` でライブラリを入れてから使います。
+
 ```
-.venv\Scripts\python step2dxf.py part.step
-.venv\Scripts\python step2dxf.py part.step --views front,top,right,iso --no-hidden
-.venv\Scripts\python step2dxf.py part.step --section z=10
-.venv\Scripts\python step2dxf.py part.step --face
+python step2dxf.py part.step
+python step2dxf.py part.step --views front,top,right,iso --no-hidden
+python step2dxf.py part.step --section z=10
+python step2dxf.py part.step --face
 ```
 
 複数のファイルをまとめて指定できます。ほかのオプションは `--help` で確認できます。
@@ -51,7 +54,7 @@ STEPファイルを開き、出し方を選んで「DXFに書き出す」を押�
 
 [MIT License](LICENSE) © 2026 hakoshiro
 
-次のライブラリを使っています(同梱はしていません)。
+次のライブラリを使用しています(同梱はしていません)。
 
 - [Open CASCADE Technology](https://dev.opencascade.org/): LGPL-2.1(例外条項つき)
 - [cadquery-ocp-novtk](https://pypi.org/project/cadquery-ocp-novtk/): Apache-2.0

@@ -23,6 +23,13 @@ if not errorlevel 1 goto setup
 set "PY=python"
 python -c "import sys" >nul 2>nul
 if not errorlevel 1 goto setup
+rem No Python on this PC, but .venv or .python in this folder may still have a working one.
+set "PY=.venv\Scripts\python.exe"
+".venv\Scripts\python.exe" -c "import sys" >nul 2>nul
+if not errorlevel 1 goto setup
+set "PY=.python\python.exe"
+".python\python.exe" -c "import sys" >nul 2>nul
+if not errorlevel 1 goto setup
 goto nopython
 
 :setup
